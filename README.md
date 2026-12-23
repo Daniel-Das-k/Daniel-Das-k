@@ -5,6 +5,18 @@
 
 <br>
 
+<img src="art/kenesis.svg" width="88" align="left" alt="">
+
+### Kenesis
+
+Turns a factory's existing cameras into a safety system. It spots missing safety gear and people in restricted areas, checks that each step of a job is done properly, and answers plain questions about what happened. Built with my team. [See the product](https://kenesis.ai)<br clear="left">
+
+<img src="art/kenesis-vision.svg" width="88" align="left" alt="">
+
+### Kenesis Vision
+
+A voice assistant for smart glasses, still a prototype. Ask about what's in front of you and it looks through the camera and answers. It can also take a note, name a song or estimate what's in your meal.<br clear="left">
+
 <img src="art/sixthsense.svg" width="88" align="left" alt="">
 
 ### SixthSense
@@ -16,6 +28,12 @@ A device that helps blind people find their way. It recognises faces, objects an
 ### SignSpeak
 
 Sign in front of a camera and it speaks for you. It reads numbers, letters and a few everyday words in Indian Sign Language, translates them and says them out loud.<br clear="left">
+
+<img src="art/kentrack.svg" width="88" align="left" alt="">
+
+### Kentrack
+
+A ride log for motorcyclists. It tracks each trip live, works out speed and cornering force, and gives every bike a passport of its rides and repairs.<br clear="left">
 
 <img src="art/procura.svg" width="88" align="left" alt="">
 
