@@ -1,18 +1,32 @@
-# Hi, I'm Daniel
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/hello-dark.svg">
+  <img src="art/hello-light.svg" width="100%" alt="Hi, I'm Daniel. I build things that see, listen and help. Next to the words, a hand drawn from tracking points waves hello.">
+</picture>
 
-Full-stack AI engineer in Chennai. I build AI products end to end and keep them running.
+<br>
 
-**Now**
-- Co-founder and CTO at [Kenesis Labs](https://kenesis.ai): computer vision for factory safety
-- Freelance: a generative-AI virtual try-on app, live in retail stores
+<img src="art/sixthsense.svg" width="88" align="left" alt="">
 
-**I work with**
-Python, FastAPI, React, TypeScript, Google Cloud, AWS, Docker, Gemini, RAG, OpenCV
+### SixthSense
 
-**Highlights**
-- Global Top 100, Google Solution Challenge 2024 (SixthSense, team project)
-- Most Innovative Startup Display of the Year, India Mobile Congress 2025
+A device that helps blind people find their way. It recognises faces, objects and banknotes, reads text aloud, and alerts a caregiver if they leave a safe area. My team and I took it to the global top 100 of Google's Solution Challenge in 2024. [Watch the demo](https://www.youtube.com/watch?v=rV3-OGka_O0)<br clear="left">
 
-**Contact:** [LinkedIn](https://linkedin.com/in/imdanieldas)
+<img src="art/signspeak.svg" width="88" align="left" alt="">
 
-Most of my client work is in private repos. Happy to walk you through it on a call.
+### SignSpeak
+
+Sign in front of a camera and it speaks for you. It reads numbers, letters and a few everyday words in Indian Sign Language, translates them and says them out loud.<br clear="left">
+
+<img src="art/procura.svg" width="88" align="left" alt="">
+
+### Procura
+
+A study partner that takes questions. Ask it about any PDF, hear a YouTube lesson in another language, or write a maths problem in the air with your finger and let it solve it.<br clear="left">
+
+<img src="art/scarlet-thread.svg" width="88" align="left" alt="">
+
+### Scarlet Thread
+
+A Bible app for iPhone, made for people who scroll. Short verses, cartoon stories, and rooms where friends read the same page together. [See the code](https://github.com/Daniel-Das-k/bible)<br clear="left">
+
+Want to build something together? [Find me on LinkedIn](https://linkedin.com/in/imdanieldas).
